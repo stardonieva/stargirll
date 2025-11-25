@@ -1,0 +1,101 @@
+
+
+
+.rasm img{
+    width: 200px;
+    height: 200px;
+    border-radius: 25px;
+    position: absolute;
+    animation: rasm 1s  linear;
+    margin-left: 500px;
+    margin-top: 250px;
+
+   
+
+}
+
+
+.rasm1 img{
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    border-radius: 25px;
+     animation: rasm1 1s  linear;
+     margin-left: 700px;
+     margin-top: 250px;
+}
+
+
+.rasm2 img{
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    border-radius: 25px;
+      animation: rasm2 1s  linear;
+      margin-left: 900px;
+      margin-top: 250px;
+   
+}
+
+
+
+.rasm3 img{
+    width: 200px;
+    height: 200px;
+    border-radius: 25px;
+    position: absolute;
+    animation: rasm3 1s  linear;
+    margin-left: 1100px;
+    margin-top: 250px;
+
+   
+   
+}
+
+@keyframes rasm{
+    0% {
+       margin-left: 0px;
+       margin-top: 0px;
+        }
+        50%{
+            margin-left: 500px;
+            margin-top: 0px;
+        }
+}
+
+@keyframes rasm1{
+    0% {
+       margin-left: 0px;
+       margin-top: 600px;
+        }
+        50%{
+            margin-left: 700px;
+            margin-top: 600px;
+        }
+}
+
+@keyframes rasm2{
+    0% {
+       margin-left: 1600px;
+       margin-top: 0px;
+        }
+        50%{
+            margin-left: 900px;
+            margin-top: 0px;
+        }
+}
+
+@keyframes rasm3{
+    0% {
+       margin-left:1600px;
+       margin-top: 600px;
+        }
+        50%{
+
+            margin-left: 1100px;
+            margin-top: 600px;
+
+        }
+
+
+}
